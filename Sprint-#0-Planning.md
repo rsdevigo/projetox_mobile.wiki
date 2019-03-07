@@ -7,5 +7,7 @@ Sprint Timebox: 2 semanas
 * Regras do Jogo
 * Criação dos Personagens
 
-## 
+## Sprint Review
+
+## Sprint Retrospective
 
